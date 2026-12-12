@@ -33,6 +33,10 @@
 <img src="https://img.shields.io/badge/Flutter-0B1F3A?style=for-the-badge&logo=flutter&logoColor=14B8A6" alt="Flutter">
 <img src="https://img.shields.io/badge/Riverpod-0B1F3A?style=for-the-badge&logo=flutter&logoColor=F59E0B" alt="Riverpod">
 <img src="https://img.shields.io/badge/Supabase-0B1F3A?style=for-the-badge&logo=supabase&logoColor=14B8A6" alt="Supabase">
+<img src="https://img.shields.io/badge/FastAPI-0B1F3A?style=for-the-badge&logo=fastapi&logoColor=14B8A6" alt="FastAPI">
+<img src="https://img.shields.io/badge/Docker-0B1F3A?style=for-the-badge&logo=docker&logoColor=14B8A6" alt="Docker">
+<img src="https://img.shields.io/badge/Firebase-0B1F3A?style=for-the-badge&logo=firebase&logoColor=F59E0B" alt="Firebase">
+<img src="https://img.shields.io/badge/Claude%20API-0B1F3A?style=for-the-badge&logo=anthropic&logoColor=F59E0B" alt="Claude API">
 <img src="https://img.shields.io/badge/PWA-0B1F3A?style=for-the-badge&logo=pwa&logoColor=F59E0B" alt="PWA">
 <img src="https://img.shields.io/badge/Git-0B1F3A?style=for-the-badge&logo=git&logoColor=F59E0B" alt="Git">
 <img src="https://img.shields.io/badge/GitHub%20Pages-0B1F3A?style=for-the-badge&logo=githubpages&logoColor=F8FAFC" alt="GitHub Pages">
@@ -47,7 +51,9 @@
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**Solo Calisthenics**](https://github.com/GrandMaster-samer/solo-calisthenics) | Offline-first training app. It plans your week, adapts as you log, keeps data encrypted, and works in English and Arabic (RTL). | Flutter, Dart, Riverpod, Drift + SQLCipher |
-| [**Food Delivery App**](https://github.com/GrandMaster-samer/food-delivery-app) | My CS senior project, built with a partner: one Android app for customers, restaurants, drivers and admins, with live order tracking. | Android, Java, Firebase, Google Maps |
+| **Food Delivery App** *(code private for now)* | My CS senior project, built with a partner: one Android app for customers, restaurants, drivers and admins, with live order tracking. Now being rebuilt in Flutter with Cloud Functions. | Android, Java, Firebase → Flutter |
+| [**Sudoku Engine**](https://github.com/GrandMaster-samer/sudoku_engine) · [play](https://grandmaster-samer.github.io/sudoku_engine/) | Puzzle generator with human-style hints (X-Wing, Swordfish…), guaranteed unique solutions and shareable friend challenges. Auto-deployed with tests on every push. | Dart, Flutter |
+| [**Barndo Planner**](https://github.com/GrandMaster-samer/barndo-planner) | Generates barndominium floor plans from a rulebook and room modules: SVG, AutoCAD DXF, cost estimate and customer proposal. Optional AI intake with the Claude API. 129 tests. | Python, FastAPI, Docker |
 | [**IPv4 Subnet Calculator**](https://github.com/GrandMaster-samer/subnet-calculator) · [live](https://grandmaster-samer.github.io/subnet-calculator/) | Network, broadcast, host range, binary view and subnet splitting, live in the browser. | JavaScript |
 | [**CSV Cleaner**](https://github.com/GrandMaster-samer/csv-cleaner) | Command-line tool that cleans messy CSV files. No dependencies, 13 unit tests. | Python |
 | [**Subscription Tracker**](https://github.com/GrandMaster-samer/subscription-tracker) · [live](https://grandmaster-samer.github.io/subscription-tracker/) | Tracks customers, renewals and monthly income, with CSV export. | JavaScript |
